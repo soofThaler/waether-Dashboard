@@ -1,0 +1,134 @@
+.About {
+    max-width: 700px;
+    margin: 40px auto;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.about-header {
+    background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+
+.about-header h2 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.subtitle {
+    margin-top: 5px;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.about-content {
+    padding: 30px;
+    color: #444;
+}
+
+.intro-text {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* --- Features Grid --- */
+.features-grid {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    justify-content: space-between;
+}
+
+.feature-card {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+    border: 1px solid #eee;
+}
+
+.feature-card h4 {
+    margin: 0 0 5px 0;
+    color: #555;
+}
+
+.feature-card p {
+    font-size: 0.9rem;
+    color: #777;
+    margin: 0;
+}
+
+/* --- Tech List --- */
+.tech-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.tech-list li {
+    background-color: #eef2f5;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+h3 {
+    color: #007bff;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+/* --- New Developer Section --- */
+.developer-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.profile-image img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 3px solid #9face6;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.developer-bio .dev-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.developer-bio p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* Responsive Design: Stack on smaller screens */
+@media (max-width: 600px) {
+    .features-grid {
+        flex-direction: column;
+    }
+    
+    .developer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}

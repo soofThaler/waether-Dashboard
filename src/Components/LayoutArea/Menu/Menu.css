@@ -1,0 +1,25 @@
+.Menu {
+    display: flex;
+    gap: 10px;
+}
+
+.Menu a {
+    text-decoration: none;
+    color: #5f6368; 
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 8px 18px;
+    border-radius: 8px; 
+    transition: all 0.2s ease-in-out;
+}
+
+.Menu a:hover {
+    background-color: #f1f3f4; 
+    color: #202124;
+}
+
+.Menu a.active {
+    background-color: #e8f0fe; 
+    color: #1a73e8;
+    font-weight: 600;
+}

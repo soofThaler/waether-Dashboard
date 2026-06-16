@@ -1,0 +1,15 @@
+.Header {
+    display: flex;
+    align-items: center;
+}
+
+.Header h1 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1a73e8; 
+    margin: 0;
+    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
